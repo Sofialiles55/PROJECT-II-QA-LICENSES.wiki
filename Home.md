@@ -14,6 +14,8 @@ This project is for the second year project of my course video game development,
 - QA in games
 - QA phases
 - Quality testing
+### Citations
+
 # Software and code licenses
 ## What is IP?
 intellectual property (IP) refers to creations of the mind, such as inventions; literary and artistic works; designs; and symbols, names and images used in commerce. IP is protected in law by, for example, patents, copyright and trademarks, which enable people to earn recognition or financial benefit from what they invent or create.  
@@ -181,8 +183,22 @@ A typical bug report progression of testing process is seen below:
 
 * Verification. After the developer fixes the issue, the tester verifies that the bug no longer occurs. 
 
-Lastly is the stabilization phase, this phase is the last part of development. It is the stage when the game gets approved for deployment.
+Lastly is the stabilization phase, this phase is the last part of development. It is the stage when the game gets approved for deployment. The stabilizing phase conducts testing on a solution whose features are complete.The team focuses on resolving and triangulating (prioritizing) bugs, environment defining and preparing the solution for release.
 
- The stabilizing phase conducts testing on a solution whose features are complete.
+## Citations
 
- The team focuses on resolving and triangulating (prioritizing) bugs, environment defining and preparing the solution for release.
+https://www.whitesourcesoftware.com/resources/blog/how-to-balance-security-and-agile-dev/
+https://creately.com/diagram/example/h2kj8ovs/qa-and-testing-workflow-procedures
+https://www.browserstack.com/guide/setup-qa-process
+https://en.wikipedia.org/wiki/Game_testing#Process
+https://visualstudiomagazine.com/articles/2013/09/01/the-threat-of-the-stabilization-phase.aspx#:~:text=The%20stabilization%20phase%20is%20a,a%20common%20form%20of%20debt.
+https://content.intland.com/blog/agile/test-management/why-qa-testing-is-so-important
+https://link.springer.com/chapter/10.1007/978-0-387-48533-1_9
+https://www.wipo.int/about-ip/en/#:~:text=Intellectual%20property%20(IP)%20refers%20to,and%20images%20used%20in%20commerce.
+https://snyk.io/learn/what-is-a-software-license/
+https://www.indeed.com/career-advice/career-development/types-of-software-license
+https://generalassetlicense.org/
+https://www.ivanti.com/blog/software-license-types
+https://www.synopsys.com/blogs/software-security/top-open-source-licenses/
+https://www.techtarget.com/searchcio/definition/software-license
+https://www.gamesindustry.biz/articles/2021-06-25-an-introduction-to-intellectual-property-in-the-games-industry#:~:text=The%20most%20relevant%20rights%20within,patents%2C%20trademarks%20and%20industrial%20designs.&text=Copyright%20guards%20the%20creative%20expression,literary%2C%20musical%20and%20artistic%20works.
